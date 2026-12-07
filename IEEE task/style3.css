@@ -1,0 +1,126 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg: #f4f4fc;
+  --card: #232a47;
+  --text: #ffffff;
+  --muted: #8d93ad;
+  --accent: #7c8cff;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: var(--bg);
+  font-family: "Poppins", "Segoe UI", Arial, sans-serif;
+}
+
+.plans {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 24px;
+  width: 100%;
+}
+
+.plan {
+  width: 100%;
+  max-width: 300px;
+  padding: 32px 28px;
+  background: var(--card);
+  color: var(--text);
+  border-radius: 10px;
+  box-shadow: 0 6px 16px rgba(35, 42, 71, 0.35);
+  display: flex;
+  flex-direction: column;
+}
+
+.plan.recommended {
+  border: 2px solid var(--accent);
+  transform: scale(1.04);
+}
+
+
+.plan h2 {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.for {
+  margin-top: 2px;
+  font-size: 0.7rem;
+  color: var(--muted);
+}
+
+.price {
+  margin: 20px 0;
+  font-size: 1.6rem;
+  font-weight: 500;
+}
+
+.plan ul {
+  list-style: none;
+  margin-bottom: 32px;
+}
+
+.plan li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+  font-size: 0.8rem;
+}
+
+
+.plan li::before {
+  content: "\2713";
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #fff;
+  color: var(--card);
+  font-size: 0.65rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn {
+  margin-top: auto;
+  padding: 10px;
+  border: 2px solid transparent;
+  border-radius: 999px;
+  background: #f4f4fc;
+  color: var(--card);
+  font-size: 0.85rem;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background 0.25s, color 0.25s, border-color 0.25s;
+}
+
+.btn:hover,
+.btn:focus-visible {
+  background: transparent;
+  color: #fff;
+  border-color: #fff;
+}
+@media (max-width: 640px) {
+  .plans {
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+  }
+
+  .plan.recommended {
+    transform: none;
+  }
+}

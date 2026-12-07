@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Diversity Inclusion Training</title>
+</head>
+<body>
+
+  <h1>Diversity Inclusion Training</h1>
+
+  <form action="/register" method="post">
+
+    <p>
+      <label for="name">Name</label><br>
+      <input type="text" id="name" name="name" required autocomplete="name">
+    </p>
+
+    <p>
+      <label for="password">Password</label><br>
+      <input type="password" id="password" name="password" placeholder="password" required autocomplete="new-password">
+    </p>
+
+    <p>
+      <label for="email">Email</label><br>
+      <input type="email" id="email" name="email" required autocomplete="email">
+    </p>
+
+    <p>
+      <label for="tel">Tel</label><br>
+      <input type="tel" id="tel" name="tel" autocomplete="tel">
+    </p>
+
+    <p>
+      <label for="organization">organization or Company</label><br>
+      <textarea id="organization" name="organization" rows="2" cols="40"></textarea>
+    </p>
+
+    <p>
+      Registration type<br>
+      <input type="checkbox" id="chk-business" name="registration_types" value="business">
+      <label for="chk-business">Business</label><br>
+      <input type="checkbox" id="chk-educator" name="registration_types" value="educator">
+      <label for="chk-educator">Educator</label><br>
+      <input type="checkbox" id="chk-parent" name="registration_types" value="parent">
+      <label for="chk-parent">Parent</label><br>
+      <input type="checkbox" id="chk-student" name="registration_types" value="student">
+      <label for="chk-student">Student</label><br>
+      <input type="checkbox" id="chk-other" name="registration_types" value="other">
+      <label for="chk-other">Other</label>
+    </p>
+
+    <p>
+      Registration type<br>
+      <input type="radio" id="rad-business" name="registration_type" value="business" required>
+      <label for="rad-business">Business</label><br>
+      <input type="radio" id="rad-educator" name="registration_type" value="educator">
+      <label for="rad-educator">Educator</label><br>
+      <input type="radio" id="rad-parent" name="registration_type" value="parent">
+      <label for="rad-parent">Parent</label><br>
+      <input type="radio" id="rad-student" name="registration_type" value="student">
+      <label for="rad-student">Student</label><br>
+      <input type="radio" id="rad-other" name="registration_type" value="other">
+      <label for="rad-other">other</label>
+    </p>
+
+    <p>
+      <button type="submit">Submit</button>
+    </p>
+
+  </form>
+
+</body>
+</html>
